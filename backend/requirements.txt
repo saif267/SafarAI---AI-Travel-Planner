@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+mcp>=1.10,<2
+google-genai
+httpx
+scikit-learn
